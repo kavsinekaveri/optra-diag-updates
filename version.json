@@ -1,11 +1,11 @@
 {
-  "versionCode": 32,
-  "versionName": "0.32-beta",
+  "versionCode": 31,
+  "versionName": "0.31-beta",
   "url": "https://github.com/kavsinekaveri/optra-diag-updates/releases/latest",
   "apkUrl": "https://github.com/kavsinekaveri/optra-diag-updates/releases/latest/download/OptraDiagTrial.apk",
   "sha256": "",
-  "notes": "- Rebuilt PDF report: verdict card, fault-code table, live-data table, ECU identity\n- Background monitoring with notifications\n- Read-the-article button for each fault code\n- Compare two reports, send report on WhatsApp\n- MAP sensor plug hint\n- Gearbox/airbag experimental warning\n- Technical report is now fully English",
-  "notes_ar": "- تقرير PDF جديد: بطاقة الحكم، جدول الأعطال، جدول القراءات، هوية الكمبيوتر\n- مراقبة بالخلفية مع إشعارات\n- زر اقرأ المقال عند كل كود عطل\n- مقارنة تقريرين وإرسال التقرير واتساب\n- تنبيه فيش حساس MAP\n- تحذير تجريبي للقير والايرباج\n- التقرير التقني كله بالإنجليزي",
-  "notes_ru": "- Новый PDF: вердикт, таблицы кодов и данных, данные блока\n- Фоновый мониторинг с уведомлениями\n- Кнопка «Читать статью» у каждого кода\n- Сравнение отчётов, отправка в WhatsApp\n- Подсказка про разъём датчика MAP",
-  "notes_uz": "- Yangi PDF: xulosa, kodlar va ma'lumotlar jadvali\n- Fonda kuzatuv va bildirishnomalar\n- Har bir kod uchun «Maqolani o'qish» tugmasi\n- Hisobotlarni solishtirish, WhatsApp'ga yuborish\n- MAP datchigi vilkasi haqida maslahat"
+  "notes": "- New home page with connection status and quick cards\n- Car information (model, year, engine, mileage)\n- Alerts: temperature, battery, RPM drop, lost link; reminders every few days\n- New phone-size PDF report with the Cairo font and 12-hour time\n- Questions page (opens the web site)\n- Warning when some fault codes do not arrive",
+  "notes_ar": "- صفحة رئيسية جديدة فيها حالة الاتصال وكروت سريعة\n- معلومات السيارة (الموديل والسنة والمحرك والعداد)\n- تنبيهات: الحرارة، البطارية، هبوط الـRPM، انقطاع الاتصال، وتذكير كل كم يوم\n- تقرير PDF جديد بمقاس الجوال بخط Cairo ووقت 12 ساعة\n- صفحة الأسئلة الشائعة (تفتح الموقع)\n- تحذير إذا بعض الأكواد ما وصلت كاملة",
+  "notes_ru": "- Новая главная страница со статусом подключения\n- Данные автомобиля (модель, год, двигатель, пробег)\n- Оповещения и напоминания\n- Новый PDF-отчёт для телефона, шрифт Cairo, 12-часовое время\n- Страница вопросов и ответов\n- Предупреждение о неполных кодах",
+  "notes_uz": "- Ulanish holati bilan yangi bosh sahifa\n- Avtomobil ma'lumoti\n- Ogohlantirish va eslatmalar\n- Telefon o'lchamidagi yangi PDF, Cairo shrifti, 12 soatlik vaqt\n- Savol-javoblar sahifasi\n- To'liq kelmagan kodlar haqida ogohlantirish"
 }
