@@ -58,6 +58,7 @@ function draw(){
   var e=document.getElementById("empty");e.textContent=u.none;e.style.display=shown?"none":"block";
   SITE.reveal();
 }
+try{var qq=new URLSearchParams(location.search).get("q");if(qq){term=qq.trim();document.getElementById("q").value=term}}catch(e){}
 document.getElementById("q").addEventListener("input",function(e){term=e.target.value.trim();draw()});
 SITE.onLang(draw);SITE.start();
 Promise.all([fetch("articles.json").then(function(r){return r.json()}),fetch("faq.json").then(function(r){return r.json()})]).then(function(r){D={a:r[0],f:r[1]};draw()}).catch(function(){document.getElementById("empty").style.display="block"});

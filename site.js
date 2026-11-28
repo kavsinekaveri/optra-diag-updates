@@ -8,7 +8,7 @@ ru:{nav_home:"Главная",nav_feat:"Возможности",nav_inst:"Уст
 uz:{nav_home:"Bosh sahifa",nav_feat:"Imkoniyatlar",nav_inst:"Oʻrnatish",nav_blog:"Savollar va maqolalar",legal1:"Ilova va undagi hamma narsa The Doctor Optra Garage ning shaxsiy mulki boʻlib, intellektual mulk qonunlari bilan himoyalangan. Nusxalash, oʻzgartirish, dekompilyatsiya, faollashtirishni aylanib oʻtish va kodlarni tarqatish taqiqlanadi, buzganlar qonuniy javobgarlikka tortilishi mumkin.",legal2:"Chevrolet, Optra, Lacetti va Gentra ularning egalarining tovar belgilaridir. Ilova mustaqil, ular bilan bogʻliq emas va ular tomonidan tasdiqlanmagan. Koʻrsatkichlar maʼlumot uchun, foydalanish foydalanuvchining oʻz xavfi ostida.",dlapp:"Ilovani yuklab olish"}
 };
 var cbs=[], lang;
-function pick(){var s=null;try{s=localStorage.getItem("lang")}catch(e){}if(s&&DIR[s])return s;var n=(navigator.language||"en").slice(0,2).toLowerCase();return DIR[n]?n:"en"}
+function pick(){var s=null;try{var pl=new URLSearchParams(location.search).get("lang");if(pl&&DIR[pl]){try{localStorage.setItem("lang",pl)}catch(e){}return pl}}catch(e){}try{s=localStorage.getItem("lang")}catch(e){}if(s&&DIR[s])return s;var n=(navigator.language||"en").slice(0,2).toLowerCase();return DIR[n]?n:"en"}
 function base(){var p=location.pathname.split("/").pop()||"index.html";return p}
 function chrome(){
   var page=base(), blog=/faq|article/.test(page);
