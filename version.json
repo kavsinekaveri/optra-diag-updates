@@ -1,11 +1,11 @@
 {
-  "versionCode": 32,
-  "versionName": "0.32-beta",
+  "versionCode": 34,
+  "versionName": "0.34-beta",
   "url": "https://github.com/kavsinekaveri/optra-diag-updates/releases/latest",
   "apkUrl": "https://github.com/kavsinekaveri/optra-diag-updates/releases/latest/download/OptraDiagTrial.apk",
   "sha256": "",
-  "notes": "- Rebuilt PDF report: verdict card, fault-code table, live-data table, ECU identity\n- Background monitoring with notifications\n- Read-the-article button for each fault code\n- Compare two reports, send report on WhatsApp\n- MAP sensor plug hint\n- Gearbox/airbag experimental warning\n- Technical report is now fully English",
-  "notes_ar": "- تقرير PDF جديد: بطاقة الحكم، جدول الأعطال، جدول القراءات، هوية الكمبيوتر\n- مراقبة بالخلفية مع إشعارات\n- زر اقرأ المقال عند كل كود عطل\n- مقارنة تقريرين وإرسال التقرير واتساب\n- تنبيه فيش حساس MAP\n- تحذير تجريبي للقير والايرباج\n- التقرير التقني كله بالإنجليزي",
-  "notes_ru": "- Новый PDF: вердикт, таблицы кодов и данных, данные блока\n- Фоновый мониторинг с уведомлениями\n- Кнопка «Читать статью» у каждого кода\n- Сравнение отчётов, отправка в WhatsApp\n- Подсказка про разъём датчика MAP",
-  "notes_uz": "- Yangi PDF: xulosa, kodlar va ma'lumotlar jadvali\n- Fonda kuzatuv va bildirishnomalar\n- Har bir kod uchun «Maqolani o'qish» tugmasi\n- Hisobotlarni solishtirish, WhatsApp'ga yuborish\n- MAP datchigi vilkasi haqida maslahat"
+  "notes": "- Wi-Fi adapters: stays connected (keeps Wi-Fi awake, auto-reconnects and continues recording, gaps are marked)\n- Acceleration test mode: records every second + summary\n- Report fixes: capture time per section, no idle ranges while driving, new hints (idle actuator, ECU not learned)\n- Throttle learn: detailed log\n- Support button, device ID, clearer errors",
+  "notes_ar": "- قطعة الواي فاي: يظل الاتصال شغال (يمنع الجوال من قطع الواي فاي، يعيد الاتصال ويكمل التسجيل ويعلّم الفجوات)\n- وضع اختبار التسارع: تسجيل كل ثانية + ملخص\n- إصلاحات التقرير: وقت الالتقاط لكل قسم، ما يعلّم قراءات الخمول وأنت تمشي، تنبيهات جديدة (محرك هواء الخمول، ECU ما تعلّم)\n- برمجة الثروتل: سجل مفصّل\n- زر الدعم وكود الجهاز ورسائل أخطاء أوضح",
+  "notes_ru": "- Wi-Fi адаптеры: стабильное соединение, автопереподключение с продолжением записи\n- Режим теста разгона: запись каждую секунду + итог\n- Исправления отчёта и новые подсказки\n- Подробный журнал обучения дросселя",
+  "notes_uz": "- Wi-Fi adapterlar: barqaror ulanish, avtomatik qayta ulanish va yozuvni davom ettirish\n- Tezlanish sinovi: har soniyada yozuv + xulosa\n- Hisobot tuzatishlari va yangi maslahatlar\n- Drossel o‘rgatish batafsil jurnali"
 }
